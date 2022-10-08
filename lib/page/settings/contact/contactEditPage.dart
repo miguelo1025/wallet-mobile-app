@@ -122,6 +122,7 @@ class _ContactEditPageState extends State<ContactEditPage> {
           TextButton(
             child: Text(i18n['delete']!, style: TextStyle(
                 fontSize: 14,
+                fontWeight: FontWeight.w500,
                 color: Color(0xFFD65A5A)
             ),),
             onPressed: _onDelete,
